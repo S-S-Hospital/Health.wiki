@@ -1,0 +1,2 @@
+SS Hospital is one of the [S.S. Hospital](http://www.ss-hospital.com/) takes complete care of their patients by providing world-class and holistic healthcare services with excellence in multi-specialties. Visit our website to know more
+  
